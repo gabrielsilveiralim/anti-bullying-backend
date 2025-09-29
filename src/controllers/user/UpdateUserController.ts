@@ -20,10 +20,13 @@ class UpdateUserController {
         requesterId,
       });
 
-      return res.json(updatedUser);
+      return res.json({
+      message: "Usuário Atualizado",
+      update: updatedUser});
     } catch (error: any) {
       return res.status(400).json({ error: error.message });
     }
+
   }
 }
 
